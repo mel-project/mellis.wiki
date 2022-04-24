@@ -26,6 +26,8 @@ The following steps might vary depending on your browser of choice. The gifs bel
 Fist Download [Mellis for windows](https://github.com/themeliolabs/mellis/releases/latest/download/mellis-windows-setup.exe)
 Below, you'll see my download begin, I click "Save to files", then the download completes in a little bubble at the top of the screen. Your download might complete in a different location. In any case, clicking on the file should run `mellis-windows-setup.exe`
 
+[[/images/windows/_step1.gif|Failedto load]]
+
 If you are presented with the screen above, don't worry, `Mellis` does not contain mallicious code and you can safely click `more info` and then `run anyway`
 
 Finally, windows will ask you if you want to run the program click `yes`. At this point the installer will start, click `next` twice. The installer might take a second to complete. After it's finished, you have installed `Mellis` and you have a shortcut on your desktop.
