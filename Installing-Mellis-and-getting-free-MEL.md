@@ -1,7 +1,9 @@
 
 # How to install `Mellis`
 
-In this tutorial we will demostrate how to create your first Themelio Wallet using `Mellis` and we will also give you a couple options for recieving your first  `MEL`. Depending on your platform, installing `Mellis` can be more or less involved, keep in mind that installation is the hardest step. If you have any questions please reach out to us on our [Discord](https://Discord.gg/mc2AspzG), not only will that help us help you, but it helps us learn how to improve our documentation. 
+In this tutorial we will demostrate how to create your first Themelio wallet using `Mellis`. We'll also give you a couple options for recieving free mainnet `MEL`! 
+
+Depending on your platform, installing `Mellis` can be more or less involved; installation is probably the hardest step. If you have any questions please reach out to us on our [Discord](https://Discord.gg/mc2AspzG). Not only will that help us help you, but it helps us learn how to improve our documentation. 
 
 1. [Installing Mellis](#installing-mellis)
     * [for Windows](#mellis-on-windows)
@@ -21,17 +23,17 @@ If you are an absolute beginner, skip to the section covering your specific OS (
 
 The following steps might vary depending on your browser of choice. The gifs below were recorded for firefox, though the steps should be very similar no matter your browser. 
 
-Fist Download [Mellis for windows](https://github.com/themeliolabs/mellis/releases/latest/download/mellis-windows-setup.exe)
-Below, you'll see my download begin, I click "Save to files", then the download completes in a little bubble at the top of the screen. Your download might complete in a different location. In any case, clicking on the file should run `mellis-windows-setup.exe`
+First, download [Mellis for windows](https://github.com/themeliolabs/mellis/releases/latest/download/mellis-windows-setup.exe)
+After finishing the download, clicking on the file should run `mellis-windows-setup.exe`
 
 <img src="images/windows/_step1.gif"  height="400"/>
 
 
-If you are presented with the screen above, don't worry, `Mellis` does not contain mallicious code and you can safely click `more info` and then `run anyway`
+If you are presented with the screen above, don't worry, You can safely click `more info` and then `run anyway`
 
 <img src="images/windows/_step2.gif"  height="400"/>
 
-Finally, windows will ask you if you want to run the program click `yes`. At this point the installer will start, click `next` twice. The installer might take a second to complete. 
+Finally, Windows will ask you if you want to run the program. Click `yes`. At this point the installer will start, click `next` twice. The installer might take a second to complete. 
 
 <img src="images/windows/_step3.gif"  height="400"/>
 
@@ -42,13 +44,13 @@ Now go to the next section [Your First Wallet](#your-first-wallet)
 ---
 ### `Mellis` on Mac
 
-To complete installation you will need a browser, in the gif below was recorded using safari. 
+To complete installation you will need a browser. The gif below was recorded using Safari. 
 
 <img src="images/windows/_Macos.gif"  height="400"/>
 
-Fist Download [Mellis for MacOS](https://github.com/themeliolabs/mellis/releases/latest/download/mellis.dmg), you'll see the download gets moved into the application tray. 
+First download [Mellis for MacOS](https://github.com/themeliolabs/mellis/releases/latest/download/mellis.dmg). The download starts in the application tray. 
 
-Open `mellis.dmg` once the download completes
+Open `mellis.dmg` once the download completes.
 
 In the window that opens up drag the `Mellis` icon into the `Applications`. Double click `Applications` and find `Mellis`. 
 Right click `Mellis`, find and click `open` at the top of the menu
@@ -103,7 +105,7 @@ First let's copy our wallet address. To do that, click the receive button and th
 
 <img src="images/readme/receive-coins.gif"  height="400"/>
 
-You can now paste it a message to your MEL-rich friend and hope they give you some, or you can hop over to our [Discord](https://Discord.gg/kNeBHn2B) where we're happy to give MEL to our beta-testers.
+You can now hop over to our [Discord](https://Discord.gg/kNeBHn2B) where we're happy to give free MEL to our beta-testers! There will also be tons of other giveaways in the future.
 
 
 ---
